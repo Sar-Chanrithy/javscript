@@ -1,5 +1,5 @@
 var person = {
-    name: "Joh",
+    name: "John",
     age: 30,
     gender: "Male",
     interests: ["reading", "traveling", "swimming"],
